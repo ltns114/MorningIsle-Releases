@@ -1,0 +1,10 @@
+{
+  "tag_name": "v1.2.2",
+  "assets": [
+    {
+      "name": "MorningIsle.apk",
+      "size": 2589652,
+      "digest": "sha256:1a678fa77f331d770f1bb671a3355175b713218b17973b02062bed9247280c69"
+    }
+  ]
+}
